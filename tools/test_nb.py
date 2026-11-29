@@ -55,7 +55,7 @@ def stub_embed(texts):
     return np.asarray(out)
 
 for tag, body in cells:
-    if tag in ("markdown", "install", "list_models", "review_optional", "demo_optional"):
+    if tag in ("markdown", "install", "list_models", "review_optional", "demo_optional", "demo_ui"):
         continue
     if tag == "setup_llm":
         cfg = body.split("key = None")[0]
